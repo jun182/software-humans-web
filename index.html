@@ -3,7 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>await greatness</title>
+    <title>Software Humans – await greatness</title>
+    <meta name="description" content="Software Humans, a Swedish non-profit association (ideell förening)." />
     <style>
       :root {
         color-scheme: dark;
@@ -13,6 +14,7 @@
         margin: 0;
         min-height: 100vh;
         display: flex;
+        flex-direction: column;
         align-items: center;
         justify-content: center;
         padding: 1.5rem;
@@ -30,6 +32,20 @@
         width: min(100%, 56rem);
         text-align: center;
         gap: 1.25rem;
+        flex: 1;
+        justify-content: center;
+      }
+
+      footer {
+        font-size: 0.8rem;
+        letter-spacing: 0.04em;
+        color: #7f95a3;
+        text-align: center;
+        line-height: 1.6;
+      }
+
+      footer a {
+        color: inherit;
       }
 
       .hero {
@@ -102,6 +118,10 @@
       <div class="hero" data-text="await greatness">await greatness</div>
       <div id="countdown" aria-live="polite"></div>
     </div>
+    <footer>
+      Software Humans · ideell förening (Swedish non-profit) · org.nr 802556-5519<br />
+      <a href="mailto:admin@software-humans.net">admin@software-humans.net</a>
+    </footer>
     <script>
       const stockholmTimeZone = "Europe/Stockholm";
       const countdownElement = document.getElementById("countdown");
